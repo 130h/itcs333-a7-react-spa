@@ -31,7 +31,7 @@ An app that talks to `GET /api/items` and `POST /api/items` (mocked in tests):
 | 6 | Component decomposition ≥3 components | 15 |
 
 ## How to work
-Fork → enable Actions → clone → `npm install` → build in `src/` → push → submit fork URL in Blackboard (Sunday 23:59, Week 14).
+Fork → enable Actions → clone → `npm install` → build in `src/` → push → submit fork URL in Blackboard.
 
 ## Run the tests locally
 ```bash
